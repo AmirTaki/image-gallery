@@ -6,7 +6,8 @@ const close = document.querySelector('span')
 
 
 const openModel = (pic) => {
-    
+    wrapper.style.display  = 'flex'
+    imgWraper.src = pic;
 } 
 images.forEach((img, index) => {
     img.addEventListener("click", () => {
