@@ -23,5 +23,6 @@ body {
 }
 
 .img-gallery img:hover {
-    
+    transform: scale(.8);
+    box-shadow: 0 32px 75px rgba(68, 77, 136, .2);   
 }
