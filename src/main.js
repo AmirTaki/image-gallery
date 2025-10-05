@@ -1,1 +1,1 @@
-s
+const images =  document.querySelectorAll("img")
