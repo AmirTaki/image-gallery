@@ -4,6 +4,13 @@ const imgWraper = document.getElementById('fullImg')
 const close = document.querySelector('span')
 
 
-images.forEach((img, index) => {
+
+const openModel = (pic) => {
     
+} 
+images.forEach((img, index) => {
+    img.addEventListener("click", () => {
+        
+    })
 })
+
