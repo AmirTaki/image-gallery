@@ -15,3 +15,5 @@ images.forEach((img, index) => {
     })
 })
 
+
+close.addEventListener("click", () => (wrapper.style.display = 'none'))
