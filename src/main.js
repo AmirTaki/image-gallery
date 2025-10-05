@@ -11,7 +11,7 @@ const openModel = (pic) => {
 } 
 images.forEach((img, index) => {
    img.addEventListener("click", () => {
-        openModel(`img/img${index}.jpg`)
+        openModel(`./src/img/img${index}.jpg`)
     })
 })
 
