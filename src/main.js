@@ -10,8 +10,8 @@ const openModel = (pic) => {
     imgWraper.src = pic;
 } 
 images.forEach((img, index) => {
-    img.addEventListener("click", () => {
-        
+   img.addEventListener("click", () => {
+        openModel(`img/img${index}.jpg`)
     })
 })
 
